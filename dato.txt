@@ -1,0 +1,3 @@
+nombre completo = Alfredo Callizaya Gutierrez
+correo institucional = alfredo.callizaya@uab.bo
+teléfono = 73053045
